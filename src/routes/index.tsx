@@ -144,7 +144,7 @@ function Hero() {
               </Link>
               . Rebuilding it from archives taught me how to earn trust, coordinate partners, and
               finish a project that spans decades. Those relationships are the main outcome: I
-              learned to learn a complex domain fast, and to check every source before I put my
+              learned to pick up a complex domain fast, and to check every source before I put my
               name on it. My technical projects sharpen the same skills: Python analysis,
               validation rubrics, and reliability testing help me explain how a result was made,
               train others to repeat the method, and defend a decision when a client asks hard
