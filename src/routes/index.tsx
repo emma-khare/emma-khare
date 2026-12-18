@@ -142,12 +142,13 @@ function Hero() {
               <Link to="/story" className="link-underline text-pink-ink">
                 myaamiaataweenki
               </Link>
-              , declared extinct and rebuilt from archival recordings and elders' speech. That work
-              taught me to learn a complex domain fast, earn trust with a community, and check
-              every source before I put my name on it. My technical projects sharpen the same
-              skills: Python analysis, validation rubrics, and reliability testing help me explain
-              how a result was made, train others to repeat the method, and defend a decision when
-              a client asks hard questions. I keep that habit in{" "}
+              . Rebuilding it from archives taught me how to earn trust, coordinate partners, and
+              finish a project that spans decades. Those relationships are the main outcome: I
+              learned to learn a complex domain fast, and to check every source before I put my
+              name on it. My technical projects sharpen the same skills: Python analysis,
+              validation rubrics, and reliability testing help me explain how a result was made,
+              train others to repeat the method, and defend a decision when a client asks hard
+              questions. I keep that habit in{" "}
               <Link to="/now" className="link-underline text-pink-ink">
                 independent evaluation projects
               </Link>
@@ -304,13 +305,14 @@ function StoryFeature() {
     <section className="relative mx-auto max-w-7xl px-6 lg:px-12 py-20">
       <div className="grid gap-10 md:grid-cols-12 items-center">
         <FadeIn className="md:col-span-7">
-          <p className="label-mono mb-4">Story · How I learned to deliver</p>
+          <p className="label-mono mb-4">Story · Relationships built</p>
           <h2 className="font-display text-4xl md:text-5xl tracking-tight text-balance leading-[1.05]">
-            An extinct language taught me <span className="gradient-ink">to question the instrument.</span>
+            What rebuilding a language taught me <span className="gradient-ink">about trust.</span>
           </h2>
           <p className="mt-5 text-lg md:text-xl text-foreground/80 leading-relaxed text-pretty max-w-[52ch]">
-            Rebuilding myaamiaataweenki from archives is where I learned to check a source before
-            trusting it, and to finish a project that took decades. That habit is the job now.
+            Rebuilding myaamiaataweenki from archives taught me how to earn trust, coordinate
+            partners, and finish a project that spans decades. The relationships built along the
+            way are the part I carry into client work.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
