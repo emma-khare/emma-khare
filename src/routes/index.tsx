@@ -7,7 +7,6 @@ import {
   StaggerItem,
   staggerItemVariants,
   PageWrap,
-  WordReveal,
 } from "@/components/Motion";
 import { Magnetic, Marquee, TiltCard } from "@/components/Interaction";
 import portrait from "@/assets/emma-headshot.jpg";
@@ -102,11 +101,12 @@ function Hero() {
       <div className="relative mx-auto max-w-6xl px-6 lg:px-12 pt-20 pb-24 lg:pt-28">
         <div className="text-center">
           <p className="ha-label mb-7">Emma Khare, Engagement Management · 2026</p>
-          <h1 className="mx-auto max-w-5xl text-4xl md:text-5xl lg:text-[3.25rem] leading-[1.12] text-balance">
-            <WordReveal
-              text={"I run the engagement from kickoff to handoff.\nClients stay informed the whole way."}
-              highlight="kickoff to handoff"
-            />
+          <h1 className="mx-auto max-w-5xl font-display text-4xl md:text-5xl lg:text-[3.4rem] leading-[1.12] tracking-tight text-balance">
+            <span className="block text-[#2b2522]">Turning friction into trust:</span>{" "}
+            <span className="mt-2 block text-[0.92em] font-medium italic text-[#9a1f3f]">
+              visionaries and clients<span className="text-[#2b2522]">.</span> onboarding{" "}
+              <span className="text-[#2b2522]">→</span> adoption
+            </span>
           </h1>
           <FadeIn delay={0.15}>
             <p className="mt-7 text-sm md:text-base text-foreground/70 tracking-wide text-balance max-w-[60ch] mx-auto">
@@ -144,7 +144,10 @@ function Hero() {
               </Link>
               , declared extinct and rebuilt from archival recordings and elders' speech. That work
               taught me to learn a complex domain fast, earn trust with a community, and check
-              every source before I put my name on it. I keep the same habit in{" "}
+              every source before I put my name on it. My technical projects sharpen the same
+              skills: Python analysis, validation rubrics, and reliability testing help me explain
+              how a result was made, train others to repeat the method, and defend a decision when
+              a client asks hard questions. I keep that habit in{" "}
               <Link to="/now" className="link-underline text-pink-ink">
                 independent evaluation projects
               </Link>

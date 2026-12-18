@@ -72,16 +72,16 @@ const projectsRaw: Project[] = [
     ],
     image: appleAudioImg,
     title: "Multi-Device AI Audio Capture Study",
-    tagline: "Lead moderator on a multi-team Apple study capturing naturalistic AI audio across consumer devices.",
+    tagline: "Lead moderator on a multi-team Apple study: authored the protocol, trained a second moderator, and delivered data to five stakeholder teams.",
     year: "2026",
     role: "Lead Moderator",
     client: "Apple (via INSPYR Solutions)",
-    tags: ["Conversational AI", "Consumer Hardware", "Moderation"],
+    tags: ["Multi-team Delivery", "Moderation", "Training & SOPs"],
     accent: "coral",
     cover:
       "from-[oklch(0.78_0.17_300)] via-[oklch(0.72_0.18_320)] to-[oklch(0.72_0.16_358)]",
     overview:
-      "Research operations for a large-scale AI data collection study across Apple hardware. Promoted to lead moderator, then trusted with two further studies.",
+      "Led research operations for a large-scale AI data collection study across Apple hardware: aligned five stakeholder teams, wrote the protocol, trained a moderator, ran 50+ sessions, and handed findings to engineering. Promoted to lead moderator, then trusted with two further studies.",
     context:
       "Engineering, design, and research needed one protocol that served concurrent studies without compromising data integrity, including a first look at naturalistic audio captured across simultaneous device setups.",
     methods: [
@@ -158,16 +158,16 @@ const projectsRaw: Project[] = [
     ],
     image: woafmeowImg,
     title: "Conversational AI for a Pet-Care App",
-    tagline: "Survey design and session synthesis for a conversational-AI pet-care app, plus early ideation for a companion smart ring.",
+    tagline: "Managed survey design and session synthesis for a conversational-AI pet-care app across U.S. and China cohorts, briefed PMs on a market risk, and shaped early smart-ring ideas.",
     year: "2025",
     role: "UX Research Intern",
     client: "Woaf Meow",
-    tags: ["Conversational AI", "Survey Research", "Session Synthesis"],
+    tags: ["Cross-market Research", "Survey Design", "Client Briefings"],
     accent: "blue",
     cover:
       "from-[oklch(0.78_0.13_200)] via-[oklch(0.7_0.16_240)] to-[oklch(0.66_0.19_270)]",
     overview:
-      "Designed and analyzed surveys and synthesized usability sessions for an early-stage conversational-AI pet-care app, plus early ideation for a companion smart ring.",
+      "Designed and analyzed surveys and synthesized usability sessions for an early-stage conversational-AI pet-care app across U.S. and China cohorts; flagged a critical team communication gap to PMs and contributed early ideation for a companion smart ring.",
     context:
       "The app was early and the smart ring still an idea. The team needed to know what pet owners wanted before committing to a direction.",
     methods: [
@@ -217,11 +217,11 @@ const projectsRaw: Project[] = [
     ],
     image: omahaImg,
     title: "Native & Indigenous-Centered Education",
-    tagline: "Research-driven, culturally responsive programming for 90+ Native students and families.",
+    tagline: "Designed and delivered culturally responsive workshops for 90+ Native students and families, lifting engagement 30% and retention 20%.",
     year: "2024, 2025",
     role: "Education Specialist",
     client: "Omaha Public Schools",
-    tags: ["Community Research", "Program Evaluation", "K-12"],
+    tags: ["Workshop Facilitation", "Program Evaluation", "Partnerships & Grants"],
     accent: "pink",
     cover:
       "from-[oklch(0.82_0.15_358)] via-[oklch(0.78_0.17_10)] to-[oklch(0.74_0.18_340)]",
@@ -284,11 +284,11 @@ const projectsRaw: Project[] = [
     actionCaption:
       "Illustration · archival field materials: maps, notes, pressed specimens, and the thread that ties the two traditions together.",
     title: "Indigeneity, Identity & Ireland",
-    tagline: "Multilingual fieldwork across Irish (Gaeilge) and Indigenous North American research communities.",
+    tagline: "Coordinated a two-continent field project with partners in Ireland and Indigenous North American communities.",
     year: "2022",
     role: "Project Coordinator",
     client: "Miami University × Foras na Gaeilge × Údarás na Gaeltachta",
-    tags: ["Ethnographic Research", "Multilingual Fieldwork"],
+    tags: ["Project Coordination", "Partner Management", "Fieldwork"],
     accent: "coral",
     cover:
       "from-[oklch(0.78_0.16_290)] via-[oklch(0.7_0.19_310)] to-[oklch(0.66_0.2_330)]",
@@ -345,11 +345,11 @@ const projectsRaw: Project[] = [
     videoUrl: "https://www.youtube.com/embed/LV52sIJmjM8",
     videoCaption: "Seven Generations Forward, an ethnographic documentary",
     title: "Ethnographic Documentary, Indigenous Climate Change",
-    tagline: "An ethnographic documentary bringing an Indigenous perspective to climate change, through interviews with Miami Tribe elders.",
+    tagline: "Researched and produced an ethnographic documentary with Miami Tribe elders, turning community interviews into a finished film on climate and sovereignty.",
     year: "2021, 2022",
     role: "Researcher & Documentarian",
     client: "Miami University",
-    tags: ["Ethnographic Research", "Documentary", "Climate"],
+    tags: ["Documentary", "Stakeholder Interviews", "Project Delivery"],
     accent: "peach",
     cover:
       "from-[oklch(0.85_0.12_70)] via-[oklch(0.74_0.15_45)] to-[oklch(0.64_0.16_25)]",
@@ -381,11 +381,11 @@ const projectsRaw: Project[] = [
     actionCaption:
       "Illustration · manuscript transcription: 1800s-era pages converted to IPA and a working database.",
     title: "Indigenous Language Preservation",
-    tagline: "Transcribing 100+ pages of 1800s-era Hanis, Coos, and Miluk manuscripts into IPA.",
+    tagline: "Transcribed 100+ pages of 1800s-era Hanis, Coos, and Miluk manuscripts, built the research database, and presented to 200+ stakeholders.",
     year: "2022",
     role: "NSF REU Fellow, Linguistics",
     client: "University of Oregon",
-    tags: ["Field Linguistics", "Archival Research", "Database Design"],
+    tags: ["Archival Research", "Database Design", "Stakeholder Presentation"],
     accent: "blue",
     cover:
       "from-[oklch(0.85_0.13_220)] via-[oklch(0.76_0.16_250)] to-[oklch(0.7_0.18_280)]",
@@ -785,27 +785,28 @@ const projectsRaw: Project[] = [
   },
 ];
 
-// Display order: lead with product / conversational-AI work, then the
-// linguistics "edge" (why she understands how people talk to machines), then
-// the community / education / fieldwork projects.
+// Display order: lead with the clearest engagement proof (multi-team Apple
+// study, two-continent Ireland project, community program, and documentary),
+// then client and stakeholder work, then independent technical projects.
 /**
- * Presentation order, not chronology. AI measurement & evaluation leads (four
- * featured), then applied AI product research, quantitative text analysis,
- * program evaluation, and language fieldwork.
+ * Presentation order, not chronology. The four featured case studies show
+ * client engagement, partner coordination, onboarding and training, and
+ * delivery. Client and stakeholder work follows, then the quantitative
+ * technical studies last.
  */
 const PROJECT_ORDER = [
-  "llm-as-judge-reliability",
-  "learning-signals-capability",
-  "ai-fluency-measure",
-  "socratic-vs-direct-tutoring",
   "apple-conversational-ai",
-  "woaf-meow-smart-ring",
-  "ai-gender-romantic-fiction",
-  "indigenous-education-omaha",
   "indigeneity-identity-ireland",
-  "nsf-reu-linguistics",
-  "myaamia-allophones",
+  "indigenous-education-omaha",
   "indigenous-climate-documentary",
+  "myaamia-allophones",
+  "woaf-meow-smart-ring",
+  "nsf-reu-linguistics",
+  "llm-as-judge-reliability",
+  "ai-fluency-measure",
+  "learning-signals-capability",
+  "socratic-vs-direct-tutoring",
+  "ai-gender-romantic-fiction",
 ];
 
 export const projects: Project[] = [...projectsRaw].sort(

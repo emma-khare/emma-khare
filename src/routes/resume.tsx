@@ -18,33 +18,37 @@ export const Route = createFileRoute("/resume")({
 });
 
 const SUMMARY =
-  "Engagement manager with a research background. I coordinate complex, high-confidentiality programs at Apple: I plan the work, keep five or more stakeholder teams aligned, train the people who run it, and report results to the people who make decisions. Before that I designed and delivered workshops for 90+ students and families, coordinated a two-continent field project with partners in Ireland, and rebuilt my tribe's language from archives. B.A. Anthropology, Summa Cum Laude.";
+  "Client-facing project lead with 3 years of experience onboarding people to new products and processes. At Apple, I run large-scale projects from kickoff to final handoff, train moderators, and write the step-by-step guides they use. I led outreach for a 90+ family program and helped raise retention 20% and engagement 30%. I explain complex steps in plain language and keep 5+ teams on one plan.";
+
+const HIGHLIGHTS = [
+  "Trained 2 moderators and oversaw a parallel setup. The team doubled session output with no protocol drift.",
+  "Led outreach, scheduling, and ongoing communication for a 90+ family program, contributing to a 20% retention increase and a 30% engagement gain.",
+  "Presented findings to the CEO, CFO, and product managers at a conversational-AI company.",
+  "Found a US and China team communication breakdown and escalated it with a recommended fix.",
+  "Wrote the playbook global teams adopted across 5+ locales and languages. It became the template for a 1,000-participant study.",
+  "Led hundreds of collection sessions on schedule and kept 5+ teams aligned on timelines, blockers, and risks in one shared tracker.",
+];
 
 const SKILLS: { group: string; items: string }[] = [
   {
-    group: "Engagement & delivery",
+    group: "Client onboarding & adoption",
     items:
-      "Client engagement · project coordination · scope & timeline planning · cross-functional team leadership · stakeholder communication & readouts · risk tracking · partner coordination · documentation & SOPs",
+      "Client onboarding · product training and support · step-by-step setup and troubleshooting guides · SOPs and playbooks · partner training · rollouts across 5+ locales",
   },
   {
-    group: "Onboarding & training",
+    group: "Project & stakeholder management",
     items:
-      "Moderator training · workshop design & facilitation · curriculum & enablement materials · SOP authoring · knowledge management · public presentations",
+      "End-to-end project ownership (kickoff to handoff) · timeline and milestone tracking · status, blocker, and risk reporting · logistics and escalation paths · process improvement · 5+ cross-functional teams",
   },
   {
-    group: "Research & evaluation",
+    group: "Communication & training",
     items:
-      "Mixed-methods research · interviews & surveys · usability testing · program evaluation · qualitative & quantitative analysis · IRB compliance · participant recruitment & screening",
+      "Day-to-day support for moderators and partner teams · plain-language presentations and visuals · gathering feedback · cross-cultural communication · facilitation and training",
   },
   {
-    group: "Tools & technical",
+    group: "Analytical & technical",
     items:
-      "SAP Professional Fundamentals · Google UX Design · Python (NLTK, NRCLex, WordNet) · Cohen's kappa · bootstrap confidence intervals · UserTesting · spreadsheets & readouts",
-  },
-  {
-    group: "Domains",
-    items:
-      "AI & conversational products · consumer hardware · K–12 education · language preservation · cross-cultural work (US, China, Ireland, Indigenous communities)",
+      "Python · Excel / Google Sheets (trackers, pivot tables) · survey design and analysis · data quality checks · Figma · currently learning system design, Asana, Jira, Notion, and CRM basics",
   },
 ];
 
@@ -56,76 +60,75 @@ const EXPERIENCE: {
 }[] = [
   {
     role: "Study Coordinator",
-    org: "Apple (via Akkodis)",
+    org: "Apple (contract via Akkodis)",
     meta: "Cupertino, CA · Oct 2026 – Present",
     bullets: [
-      "Own end-to-end delivery of qualitative and mixed-methods studies across multiple product areas, including high-confidentiality programs with enhanced security requirements.",
-      "Plan scope, timelines, recruitment, and scheduling for concurrent studies, and keep each one on track from kickoff to final readout.",
-      "Lead research sessions and stakeholder share-outs, translating findings into decisions for product, design, and engineering partners.",
-      "Partner with product managers, designers, and engineers to align objectives and adapt terminology for technical and non-technical audiences.",
-      "Author standardized SOPs and contribute to research operations, documentation, and knowledge-management practices.",
+      "Own large-scale collection projects from kickoff to final handoff. Track timelines and milestones across hundreds of sessions, and report progress, blockers, and risks to engineering and operations partners in one shared tracker.",
+      "Support onsite moderators and partner teams each phase. Share status and clear blockers early.",
+      "Train moderators and partner teams on each new study. Write the setup, teardown, and troubleshooting guides they use, so people with different technical skill levels run the process the same way.",
+      "Diagnose hardware and software problems during live sessions. Turn each root cause into a documented fix and a process update that stops a repeat.",
     ],
   },
   {
-    role: "UX Researcher / Research Moderator",
-    org: "Apple (via INSPYR Solutions)",
+    role: "UX Researcher / Study Moderator",
+    org: "Apple (contract via INSPYR Solutions)",
     meta: "Cupertino, CA · Jan 2026 – Oct 2026",
     bullets: [
-      "Designed and led 4+ end-to-end mixed-methods studies across Apple consumer hardware, turning research questions into repeatable protocols.",
-      "Authored the full protocol for a large-scale, multi-team conversational-AI study, including procedures designed for international replication.",
-      "Moderated hundreds of participant sessions across iPhone, iPad, Mac, Vision Pro, and AirPods while holding data integrity and procedural consistency.",
-      "Coordinated 5+ stakeholder teams across engineering, design, and research to define requirements and run the end-to-end collection and moderation process.",
-      "Created standardized SOPs and trained 2 new moderators; tracked study progress and delivered stakeholder-facing reports.",
+      "Managed 4+ end-to-end study projects across iPhone, iPad, Mac, Vision Pro, and AirPods. Turned open questions into clear plans and repeatable protocols.",
+      "Moderated 50+ one-hour sessions and tracked 100+ participants. Trained 2 moderators and oversaw a parallel setup; the team doubled output without protocol drift.",
+      "Wrote the playbook global teams adopted across 5+ locales and languages. It became the template for later phases, including a 1,000-participant study.",
+      "Brought 5+ teams with competing needs onto one plan, then reported findings in plain summaries that shaped product decisions.",
+    ],
+  },
+  {
+    role: "User Experience Designer",
+    org: "Luv Health Inc.",
+    meta: "Los Angeles, CA (Remote) · Dec 2025 – Jan 2026",
+    bullets: [
+      "Worked directly with the CEO and CFO at an early-stage healthcare company. Onboarded engineers to develop its first product iterations.",
+      "Researched fast-care companies such as ZocDoc and designed questionnaires and interface prototypes.",
+    ],
+  },
+  {
+    role: "Education Specialist, Program Evaluation",
+    org: "Omaha Public Schools",
+    meta: "Omaha, NE · Apr 2024 – Aug 2025",
+    bullets: [
+      "Managed outreach, scheduling, and ongoing communication for a 90+ family program. Contributed to a 20% retention increase and a 30% engagement gain.",
+      "Built and ran a mixed-methods evaluation (surveys, interviews, program data) and presented findings to district staff and funders in plain language.",
+      "Won $35K+ in program funding through grant writing and partner coordination.",
     ],
   },
   {
     role: "UX Research Intern",
-    org: "Woaf Meow",
-    meta: "Remote / Cross-market · Jan 2024 – Sept 2025",
+    org: "Woaf Meow (conversational AI, US and China markets)",
+    meta: "Remote · Jan 2024 – Sep 2025",
     bullets: [
-      "Moderated usability sessions for a conversational-AI pet-care app and companion health wearable across U.S. and China cohorts, surfacing cross-cultural differences in onboarding and navigation.",
-      "Identified a critical U.S./China product-team communication breakdown and briefed PMs to support roadmap decisions.",
-      "Delivered personas, journey maps, and usability reports that informed global market-expansion priorities.",
+      "Ran usability sessions for a conversational-AI pet-care app and a companion wearable concept with US and China cohorts. Found differences in onboarding and navigation and shared them with product teams.",
+      "Designed and analyzed surveys, then turned findings into personas, journey maps, and reports that guided market-expansion priorities.",
+      "Presented findings to the CEO, CFO, and product managers. Found a communication breakdown between US and China teams in study data and escalated it with a recommended fix.",
     ],
+  },
+];
+
+const EARLIER = [
+  {
+    title: "Project Coordinator, Indigeneity, Identity & Ireland, Miami University (2022).",
+    text: "Coordinated interviews, consent, IRB, and travel logistics with Foras na Gaeilge and Údarás na Gaeltachta.",
   },
   {
-    role: "Education Specialist, Native & Indigenous-Centered Education",
-    org: "Omaha Public Schools",
-    meta: "Omaha, NE · Apr 2024 – Aug 2025",
-    bullets: [
-      "Designed and delivered culturally responsive workshops for 90+ students and families, using structured feedback to improve engagement by 30%.",
-      "Built and ran an applied mixed-methods evaluation (surveys, interviews, program evaluations) to measure outcomes, contributing to a 20% retention boost.",
-      "Secured $35K+ in program funding through grant writing and stakeholder partnerships.",
-    ],
+    title: "NSF REU Fellow, University of Oregon (2022).",
+    text: "Built the research database (40% lift in use) and presented to 200+ stakeholders.",
   },
   {
-    role: "Project Coordinator, Indigeneity, Identity & Ireland",
-    org: "Miami University · Foras na Gaeilge & Údarás na Gaeltachta",
-    meta: "Oxford, OH / Ireland · Aug 2022 – Dec 2022",
-    bullets: [
-      "Coordinated a multilingual field project across two continents with external partners, managing interviews, scheduling, logistics, and IRB documentation.",
-      "Synthesized qualitative and archival data into clear deliverables for academic and community stakeholders.",
-    ],
+    title: "Teaching Assistant, Elkhorn Public Schools (Jan 2024 – Apr 2024).",
+    text: "Built and adapted materials for students from different cultural and language backgrounds. Coordinated with teachers across subjects to design lessons.",
   },
-  {
-    role: "NSF REU Fellow, Linguistics",
-    org: "University of Oregon",
-    meta: "Eugene, OR · Jun – Aug 2022",
-    bullets: [
-      "Conducted Indigenous language-preservation research on Hanis, Coos, and Miluk, transcribing and converting 100+ pages of 1800s-era manuscripts into IPA and English.",
-      "Built and maintained an interactive research database used by academic and community researchers.",
-      "Presented findings to 200+ academic and community stakeholders, including tribal members, university faculty, and federal grant administrators.",
-    ],
-  },
-  {
-    role: "Qualitative Data Analyst",
-    org: "#Native: Decolonizing Social Media · Miami University",
-    meta: "2021 – 2022",
-    bullets: [
-      "Analyzed multimedia engagement patterns of Indigenous creators across social platforms, evaluating representation trends, audience reach, and frameworks of digital agency.",
-      "Synthesized findings into advocacy-oriented reports presented at the Miami University Undergraduate Research Forum.",
-    ],
-  },
+];
+
+const SERVICE = [
+  "Presentations: UNMC High School Alliance, education materials; Miami Tribe of Oklahoma, social media research.",
+  "Customer service & volunteering: Starbucks · Target · J.Crew · Madewell · Nebraska Furniture Mart · grocery stores. Volunteer at retirement homes, churches, halfway houses, Ronald McDonald House, and hospitals.",
 ];
 
 const PROJECTS: { title: string; meta: string; bullets: string[] }[] = [
@@ -227,10 +230,12 @@ function Resume() {
               The <span className="gradient-ink">long form</span>.
             </h1>
             <p className="mt-5 text-lg text-foreground/80">
-              Client Engagement · Onboarding · Training · Project Delivery
+              Client Engagement Manager · Onboarding, Training &amp; Project Delivery
             </p>
             <p className="mt-2 label-mono max-w-full break-words">
               San Jose, CA ·{" "}
+              <a href="tel:+14028897712" className="link-underline">(402) 889-7712</a>{" "}
+              ·{" "}
               <a href="mailto:emmakhare24@gmail.com" className="link-underline">emmakhare24@gmail.com</a>{" "}
               ·{" "}
               <a href="https://www.linkedin.com/in/emma-khare/" target="_blank" rel="noreferrer" className="link-underline">
@@ -276,6 +281,18 @@ function Resume() {
         </FadeIn>
       </section>
 
+      {/* Client engagement highlights */}
+      <Row label="Client engagement highlights">
+        <ul className="space-y-3">
+          {HIGHLIGHTS.map((h) => (
+            <li key={h} className="flex gap-3 text-foreground/85 text-pretty leading-relaxed">
+              <span className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-pink-ink" aria-hidden="true" />
+              <span>{h}</span>
+            </li>
+          ))}
+        </ul>
+      </Row>
+
       {/* Experience */}
       <Row label="Experience">
         <div className="space-y-10">
@@ -290,6 +307,20 @@ function Resume() {
               </div>
               <Bullets items={job.bullets} />
             </FadeIn>
+          ))}
+        </div>
+      </Row>
+
+      {/* Earlier experience & service */}
+      <Row label="Earlier experience & service">
+        <div className="space-y-4">
+          {EARLIER.map((e) => (
+            <p key={e.title} className="text-foreground/85 leading-relaxed text-pretty">
+              <strong className="font-medium text-foreground">{e.title}</strong> {e.text}
+            </p>
+          ))}
+          {SERVICE.map((s) => (
+            <p key={s} className="text-sm text-foreground/70 leading-relaxed text-pretty">{s}</p>
           ))}
         </div>
       </Row>
@@ -329,8 +360,8 @@ function Resume() {
           </h3>
           <p className="label-mono mt-1">Dec 2022</p>
           <p className="mt-3 text-foreground/85 text-pretty leading-relaxed">
-            Summa Cum Laude · GPA 3.98 · Dean's List &amp; President's List. Relevant coursework:
-            Computational Linguistics, Linguistic Anthropology, Research Methods.
+            Summa Cum Laude · GPA 3.98/4.00 · Minor: Linguistics · Study abroad: MUDEC,
+            Luxembourg (Fall 2022).
           </p>
         </FadeIn>
       </Row>
