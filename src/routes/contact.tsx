@@ -42,7 +42,7 @@ export const Route = createFileRoute("/contact")({
       { title: "Contact | Emma Khare" },
       {
         name: "description",
-        content: "Get in touch with Emma Khare, AI evaluation and measurement researcher.",
+        content: "Get in touch with Emma Khare, engagement manager for client engagement, onboarding, training, and project delivery.",
       },
       { property: "og:title", content: "Contact | Emma Khare" },
       { property: "og:description", content: "Get in touch with Emma Khare." },
@@ -75,8 +75,8 @@ function Contact() {
           </h1>
           <FadeIn delay={0.4} className="mt-8 max-w-xl">
             <p className="text-lg text-foreground/80 leading-relaxed text-pretty">
-              Bring me a study that needs designing, a benchmark nobody trusts yet, or a team that
-              needs measurement owned end to end. I answer every message.
+              Bring me a program that needs onboarding, a team that needs training, or an engagement
+              that needs delivering end to end. I answer every message.
             </p>
           </FadeIn>
         </div>

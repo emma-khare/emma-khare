@@ -42,7 +42,7 @@ export function Header() {
             <span className="absolute inset-0 rounded-full bg-pink animate-ping opacity-50" />
           </span>
           <span className="font-display text-lg leading-none whitespace-nowrap">Emma Khare</span>
-          <span className="label-mono hidden lg:inline">AI Evaluation</span>
+          <span className="label-mono hidden lg:inline">Engagement Management</span>
         </Link>
 
         <nav className="hidden items-center gap-1 md:flex sm:gap-2">

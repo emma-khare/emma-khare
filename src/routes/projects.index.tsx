@@ -17,12 +17,12 @@ export const Route = createFileRoute("/projects/")({
       {
         name: "description",
         content:
-          "AI measurement and evaluation case studies by Emma Khare: instrument design, statistical validation, and human-AI product research.",
+          "Case studies by Emma Khare: client engagement, onboarding, training, and end-to-end delivery of research and evaluation projects.",
       },
       { property: "og:title", content: "Case Studies | Emma Khare" },
       {
         property: "og:description",
-        content: "AI measurement and evaluation case studies by Emma Khare.",
+        content: "Case studies by Emma Khare on client engagement, onboarding, training, and project delivery.",
       },
     ],
   }),
@@ -46,22 +46,21 @@ function ProjectsIndex() {
         <FadeIn>
           <p className="label-mono mb-6">Index · {projects.length} case studies</p>
           <h1 className="font-display text-5xl md:text-7xl tracking-tight max-w-[16ch] text-balance">
-            Evaluating AI is a <span className="gradient-ink">measurement problem.</span>
+            The work, <span className="gradient-ink">start to finish.</span>
           </h1>
           <p className="mt-7 text-lg md:text-xl text-foreground/75 leading-relaxed text-pretty max-w-[58ch]">
-            I design rubrics, run experiments, and check the statistics behind them, then talk to
-            the people the numbers describe. Linguistics and anthropology taught me to question an
-            instrument; product research taught me to ship one. LLM judges, tutoring transcripts,
-            fluency scales: in each case the question is whether the number measures the thing it
-            names.
+            I deliver research and evaluation projects end to end: scope, protocol, recruitment,
+            sessions, analysis, and the readout that follows. Each case study shows how I ran the
+            engagement, from a multi-team Apple study to a two-continent field project and a
+            documentary made with Miami Tribe elders.
           </p>
         </FadeIn>
       </section>
 
-      {/* Featured: AI measurement & evaluation gave the brand */}
+      {/* Featured: flagship engagements */}
       <section className="mx-auto max-w-7xl px-6 lg:px-12 pb-16">
         <FadeIn>
-          <p className="label-mono mb-8">Featured · AI measurement &amp; evaluation</p>
+          <p className="label-mono mb-8">Featured · Flagship engagements</p>
         </FadeIn>
         <StaggerList className="grid gap-x-8 gap-y-16 md:grid-cols-2">
           {featured.map((p, i) => (
@@ -72,11 +71,11 @@ function ProjectsIndex() {
         </StaggerList>
       </section>
 
-      {/* More: applied AI product research, then language & fieldwork */}
+      {/* More: product research, then language & fieldwork */}
       {more.length > 0 && (
         <section className="mx-auto max-w-7xl px-6 lg:px-12 pt-14 pb-24 border-t border-hairline">
           <FadeIn>
-            <p className="label-mono mb-8">More research · applied AI, language &amp; fieldwork</p>
+            <p className="label-mono mb-8">More work · research, language &amp; fieldwork</p>
           </FadeIn>
           <StaggerList className="grid gap-x-8 gap-y-16 md:grid-cols-2">
             {more.map((p, i) => (
@@ -92,7 +91,7 @@ function ProjectsIndex() {
       <section className="mx-auto max-w-7xl px-6 lg:px-12 pb-24 border-t border-hairline pt-14">
         <div className="flex flex-wrap items-center justify-between gap-6">
           <p className="font-display text-3xl md:text-4xl tracking-tight text-balance max-w-[26ch]">
-            Have a study that belongs on this page?{" "}
+            Have a program that needs delivering?{" "}
             <span className="gradient-ink">Tell me about it.</span>
           </p>
           <Link to="/contact" className="inline-flex items-center gap-2 rounded-full bg-foreground text-background px-6 py-3 text-sm font-medium hover:scale-[1.02] transition-transform">

@@ -306,13 +306,13 @@ function Story() {
             </p>
             <div className="border-l-2 border-pink-ink pl-5 pt-2 md:pl-6">
               <p className="font-display text-[1.75rem] md:text-[2.5rem] leading-[1.14] text-balance text-pink">
-                Your team already has the data. I'm the one who makes it measurable.
+                Your team already has the data. I'm the one who turns it into a decision.
               </p>
               <Link
                 to="/contact"
                 className="mt-5 inline-flex items-center gap-2 label-mono link-underline"
               >
-                Tell me what your team is sitting on →
+                Tell me what your team is working on →
               </Link>
             </div>
           </FadeIn>
@@ -327,7 +327,7 @@ function Story() {
       {/* THESIS: the language work applied to technology */}
       <section className="mx-auto max-w-4xl px-6 lg:px-12 py-16 border-t border-hairline">
         <FadeIn>
-          <p className="label-mono mb-6">The same habit, applied to AI</p>
+          <p className="label-mono mb-6">The same habit, applied to a new field</p>
           <p className="font-display text-4xl md:text-6xl tracking-tight text-balance leading-[1.05] max-w-[24ch]">
             I don't hand over a number I <span className="gradient-ink">can't defend.</span>
           </p>

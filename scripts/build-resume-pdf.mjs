@@ -25,7 +25,7 @@ const CHROME =
   "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome";
 
 const NAME = "Emma Khare";
-const DISCIPLINE = "AI Evaluation &amp; Measurement · Computational Linguistics · Conversational AI";
+const DISCIPLINE = "Client Engagement · Onboarding · Training · Project Delivery";
 const CONTACT = [
   "San Jose, CA",
   "emmakhare24@gmail.com",
@@ -34,7 +34,7 @@ const CONTACT = [
 ];
 
 const SUMMARY =
-  "Evaluation and measurement researcher focused on whether the instruments we use to evaluate language models, including rubrics, benchmarks, and LLM judges, measure what they claim. Currently a Study Coordinator at Apple, running end-to-end research in high-confidentiality programs, after a year of study design, protocol development, moderation, and stakeholder reporting across iPhone, iPad, Mac, Vision Pro, and AirPods.";
+  "Engagement manager with a research background. I coordinate complex, high-confidentiality programs at Apple: I plan the work, keep five or more stakeholder teams aligned, train the people who run it, and report results to the people who make decisions. Before that I designed and delivered workshops for 90+ students and families, coordinated a two-continent field project with partners in Ireland, and rebuilt my tribe's language from archives. B.A. Anthropology, Summa Cum Laude.";
 
 const EXPERIENCE = [
   {
@@ -42,10 +42,10 @@ const EXPERIENCE = [
     org: "Apple (via Akkodis)",
     meta: "Cupertino, CA · Oct 2026 – Present",
     bullets: [
-      "Independently plan, execute, and synthesize qualitative and mixed-methods studies across multiple product areas, including high-confidentiality projects with enhanced security requirements.",
-      "Develop research protocols, manage participant recruitment and screening, and lead end-to-end research sessions under strict confidentiality, disclosure-handling, and project-specific security protocols.",
-      "Analyze complex qualitative findings and survey data, translating research into actionable insights and stakeholder share-outs that inform product and design decisions.",
-      "Partner with product managers, designers, and engineers to align research objectives with user needs and business goals, adapting terminology for technical and non-technical audiences.",
+      "Own end-to-end delivery of qualitative and mixed-methods studies across multiple product areas, including high-confidentiality programs with enhanced security requirements.",
+      "Plan scope, timelines, recruitment, and scheduling for concurrent studies, and keep each one on track from kickoff to final readout.",
+      "Lead research sessions and stakeholder share-outs, translating findings into decisions for product, design, and engineering partners.",
+      "Partner with product managers, designers, and engineers to align objectives and adapt terminology for technical and non-technical audiences.",
       "Author standardized SOPs and contribute to research operations, documentation, and knowledge-management practices.",
     ],
   },
@@ -54,11 +54,11 @@ const EXPERIENCE = [
     org: "Apple (via INSPYR Solutions)",
     meta: "Cupertino, CA · Jan 2026 – Oct 2026",
     bullets: [
-      "Designed and led 4+ end-to-end mixed-methods UX research studies across Apple consumer hardware, translating research questions into repeatable data-collection protocols.",
-      "Authored the full protocol for a large-scale, multi-team conversational-AI data-collection study, including procedures designed for international replication.",
-      "Moderated hundreds of participant sessions across iPhone, iPad, Mac, Vision Pro, and AirPods while maintaining data integrity, procedural consistency, and high-quality participant interaction.",
-      "Coordinated with 5+ stakeholder teams across engineering, design, and research to define study requirements and operationalize the end-to-end collection and moderation process.",
-      "Created standardized SOPs and trained 2 new moderators; tracked study progress and synthesized usability findings into stakeholder-facing reports.",
+      "Designed and led 4+ end-to-end mixed-methods studies across Apple consumer hardware, turning research questions into repeatable protocols.",
+      "Authored the full protocol for a large-scale, multi-team conversational-AI study, including procedures designed for international replication.",
+      "Moderated hundreds of participant sessions across iPhone, iPad, Mac, Vision Pro, and AirPods while holding data integrity and procedural consistency.",
+      "Coordinated 5+ stakeholder teams across engineering, design, and research to define requirements and run the end-to-end collection and moderation process.",
+      "Created standardized SOPs and trained 2 new moderators; tracked study progress and delivered stakeholder-facing reports.",
     ],
   },
   {
@@ -67,7 +67,7 @@ const EXPERIENCE = [
     meta: "Remote / Cross-market · Jan 2024 – Sept 2025",
     bullets: [
       "Moderated usability sessions for a conversational-AI pet-care app and companion health wearable across U.S. and China cohorts, surfacing cross-cultural differences in onboarding and navigation.",
-      "Synthesized mixed-methods findings to identify a critical U.S./China product-team communication breakdown and communicated the issue to PMs to support roadmap decisions.",
+      "Identified a critical U.S./China product-team communication breakdown and briefed PMs to support roadmap decisions.",
       "Delivered personas, journey maps, and usability reports that informed global market-expansion priorities.",
     ],
   },
@@ -76,8 +76,8 @@ const EXPERIENCE = [
     org: "Omaha Public Schools",
     meta: "Omaha, NE · Apr 2024 – Aug 2025",
     bullets: [
-      "Built and ran an applied mixed-methods evaluation framework using surveys, interviews, and program evaluations to measure learning outcomes, contributing to a 20% retention boost.",
-      "Designed and delivered culturally responsive workshops for 90+ students and families, using structured feedback and evaluation to improve engagement by 30%.",
+      "Designed and delivered culturally responsive workshops for 90+ students and families, using structured feedback to improve engagement by 30%.",
+      "Built and ran an applied mixed-methods evaluation (surveys, interviews, program evaluations) to measure outcomes, contributing to a 20% retention boost.",
       "Secured $35K+ in program funding through grant writing and stakeholder partnerships.",
     ],
   },
@@ -86,8 +86,8 @@ const EXPERIENCE = [
     org: "Miami University · Foras na Gaeilge &amp; Údarás na Gaeltachta",
     meta: "Oxford, OH / Ireland · Aug 2022 – Dec 2022",
     bullets: [
-      "Coordinated multilingual applied field research across two continents, managing interviews, scheduling, logistics, and IRB documentation.",
-      "Synthesized qualitative and archival data into clear findings for academic and community stakeholders.",
+      "Coordinated a multilingual field project across two continents with external partners, managing interviews, scheduling, logistics, and IRB documentation.",
+      "Synthesized qualitative and archival data into clear deliverables for academic and community stakeholders.",
     ],
   },
   {
@@ -148,33 +148,34 @@ const PROJECTS = [
 
 const SKILLS = [
   {
-    group: "Research methods",
+    group: "Engagement &amp; delivery",
     items:
-      "Usability testing · mixed-methods research · qualitative &amp; quantitative analysis · ethnographic field research · semi-structured interviews · survey design · contextual inquiry · persona development · journey mapping · thematic &amp; affinity analysis · participant recruitment &amp; screening",
+      "Client engagement · project coordination · scope &amp; timeline planning · cross-functional team leadership · stakeholder communication &amp; readouts · risk tracking · partner coordination · documentation &amp; SOPs",
   },
   {
-    group: "Research operations",
+    group: "Onboarding &amp; training",
     items:
-      "End-to-end study design · moderation SOPs · protocol authoring · IRB-compliant participant research · cross-functional stakeholder management · research synthesis &amp; reporting · moderator training",
+      "Moderator training · workshop design &amp; facilitation · curriculum &amp; enablement materials · SOP authoring · knowledge management · public presentations",
   },
   {
-    group: "AI &amp; conversational research",
+    group: "Research &amp; evaluation",
     items:
-      "Study design for AI prompt-creation tasks · conversation-design protocols · human–AI interaction research · sentiment analysis",
+      "Mixed-methods research · interviews &amp; surveys · usability testing · program evaluation · qualitative &amp; quantitative analysis · IRB compliance · participant recruitment &amp; screening",
   },
   {
-    group: "Technical",
+    group: "Tools &amp; technical",
     items:
-      "Python (NLTK, NRCLex, WordNet) · Cohen's kappa · bootstrap confidence intervals · qualitative coding",
+      "SAP Professional Fundamentals · Google UX Design · Python (NLTK, NRCLex, WordNet) · Cohen's kappa · bootstrap confidence intervals · UserTesting · spreadsheets &amp; readouts",
   },
   {
-    group: "Domain strengths",
+    group: "Domains",
     items:
-      "Cross-cultural research (US, China, Ireland, Indigenous communities) · multilingual fieldwork · consumer hardware · language preservation · K–12 community research",
+      "AI &amp; conversational products · consumer hardware · K–12 education · language preservation · cross-cultural work (US, China, Ireland, Indigenous communities)",
   },
 ];
 
 const CERTS = [
+  "SAP Professional Fundamentals, SAP via Coursera · Sep 2025",
   "Foundations of UX Design, Google via Coursera · Aug 2025",
   "Coding for Beginners 1: Python, Udemy · Apr 2025",
   "A to Z Grantwriting (2.4 CEU), University of Nebraska Omaha · Apr 2024",
@@ -374,7 +375,7 @@ const html = `<!doctype html>
     <h2>Experience</h2>
     ${jobs(EXPERIENCE)}
 
-    <h2>Selected research projects</h2>
+    <h2>Selected projects</h2>
     ${projects(PROJECTS)}
 
     <h2>Core skills</h2>

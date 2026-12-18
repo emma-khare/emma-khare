@@ -103,13 +103,13 @@ const html = `<!doctype html>
   </head>
   <body>
     <div class="frame">
-      <p class="eyebrow">AI Evaluation &amp; Measurement</p>
+      <p class="eyebrow">Client Engagement &middot; Onboarding &middot; Training &middot; Delivery</p>
       <h1>Emma Khare</h1>
       <div class="rule"></div>
-      <p class="tagline">Measurement validity, LLM judges,<br />and language data.</p>
-      <p class="sub">Study Coordinator at Apple &middot; San Jose, CA</p>
+      <p class="tagline">I run the engagement<br />from kickoff to handoff.</p>
+      <p class="sub">Engagement Manager &middot; San Jose, CA</p>
       <div class="foot">
-        <span>Research portfolio</span>
+        <span>Portfolio</span>
         <span class="url">emma-khare-portfolio.vercel.app</span>
       </div>
     </div>

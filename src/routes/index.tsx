@@ -18,14 +18,14 @@ import paperTile from "@/assets/paper-tile.webp";
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "Emma Khare | AI Evaluation & Measurement · Computational Linguistics" },
+      { title: "Emma Khare | Client Engagement · Onboarding · Training · Project Delivery" },
       {
         name: "description",
         content:
-          "Evaluation and measurement researcher specializing in the validity of AI measurement: LLM evaluation, inter-rater reliability, psychometrics, and language data. Currently at Apple. San Jose, CA.",
+          "Engagement manager: client engagement, onboarding, training, and end-to-end project delivery. Currently coordinating studies at Apple. San Jose, CA.",
       },
-      { property: "og:title", content: "Emma Khare | AI Evaluation & Measurement · Computational Linguistics" },
-      { property: "og:description", content: "Evaluation researcher: AI measurement validity, LLM judges, inter-rater reliability, and computational linguistics. Currently at Apple." },
+      { property: "og:title", content: "Emma Khare | Client Engagement · Onboarding · Training · Project Delivery" },
+      { property: "og:description", content: "Engagement manager: client engagement, onboarding, training, and project delivery. Currently at Apple." },
     ],
   }),
   component: Home,
@@ -45,12 +45,12 @@ function Home() {
 }
 
 const HERO_KEYWORDS = [
-  "Measurement validity",
-  "LLM evaluation",
-  "Inter-rater reliability",
-  "Experiment design",
-  "Ethnographic fieldwork",
-  "Language data",
+  "Client engagement",
+  "Onboarding",
+  "Training & enablement",
+  "Project delivery",
+  "Stakeholder communication",
+  "Cross-functional teams",
 ];
 
 /** Portrait that leans with the pointer, floating gently on its own. */
@@ -101,17 +101,16 @@ function Hero() {
       </div>
       <div className="relative mx-auto max-w-6xl px-6 lg:px-12 pt-20 pb-24 lg:pt-28">
         <div className="text-center">
-          <p className="ha-label mb-7">Emma Khare, AI Evaluation & Measurement · 2026</p>
+          <p className="ha-label mb-7">Emma Khare, Engagement Management · 2026</p>
           <h1 className="mx-auto max-w-5xl text-4xl md:text-5xl lg:text-[3.25rem] leading-[1.12] text-balance">
             <WordReveal
-              text={"An AI can be accurate and still not right.\nI measure the difference."}
-              highlight="measure the difference"
+              text={"I run the engagement from kickoff to handoff.\nClients stay informed the whole way."}
+              highlight="kickoff to handoff"
             />
           </h1>
           <FadeIn delay={0.15}>
             <p className="mt-7 text-sm md:text-base text-foreground/70 tracking-wide text-balance max-w-[60ch] mx-auto">
-              AI Evaluation &amp; Measurement · Computational Linguistics · Currently at Apple ·
-              San Jose, CA
+              Client Engagement · Onboarding · Training · Project Delivery
             </p>
           </FadeIn>
           <div className="my-12 flex justify-center" aria-hidden>
@@ -128,30 +127,32 @@ function Hero() {
           </FadeIn>
           <FadeIn delay={0.1} className="md:col-span-7 space-y-5">
             <p className="ha-lead text-2xl md:text-[1.6rem] leading-snug text-balance">
-              Test the instrument. Find the missing data. Give the data a{" "}
-              <span className="ha-say">voice</span>.
+              Scope it. Onboard the team. Train the users.{" "}
+              <span className="ha-say">Deliver the work.</span>
             </p>
             <p className="text-lg md:text-xl leading-relaxed text-pretty">
-              At Apple I led moderation on a multi-team study of naturalistic AI audio across
-              devices, and I now coordinate studies there. Before that I studied my tribe's
-              language,{" "}
+              At Apple I coordinate studies across multiple product teams: I plan the schedule,
+              write the protocol, keep five or more stakeholder teams aligned, and report results
+              to the people who make decisions. Before that I trained new moderators, ran workshops
+              for 90+ students and families, and coordinated a two-continent field project with
+              partners in Ireland.
+            </p>
+            <p className="ha-muted text-base md:text-lg leading-relaxed text-pretty">
+              I also studied my tribe's language,{" "}
               <Link to="/story" className="link-underline text-pink-ink">
                 myaamiaataweenki
               </Link>
-              , declared extinct and rebuilt from archival recordings and elders' speech. It taught
-              me how much people carry in their words, and how easily a{" "}
-              <span className="ha-say">measurement misses it.</span>
-            </p>
-            <p className="ha-muted text-base md:text-lg leading-relaxed text-pretty">
-              I've also built evaluation skills through{" "}
+              , declared extinct and rebuilt from archival recordings and elders' speech. That work
+              taught me to learn a complex domain fast, earn trust with a community, and check
+              every source before I put my name on it. I keep the same habit in{" "}
               <Link to="/now" className="link-underline text-pink-ink">
-                a self-directed research portfolio
-              </Link>{" "}
-              on LLM judge reliability, instrument validation, and AI tutoring experiments.
+                independent evaluation projects
+              </Link>
+              .
             </p>
             <p className="text-base md:text-lg leading-relaxed text-pretty">
-              I'm looking for a team where language, culture, and fieldwork shape how AI gets built
-              and evaluated. Start with the case studies, then{" "}
+              I'm looking for an Engagement Manager role where I own client relationships,
+              onboarding, training, and delivery end to end. Start with the case studies, then{" "}
               <Link to="/contact" className="link-underline text-pink-ink">
                 tell me what your team is working on
               </Link>
@@ -205,7 +206,7 @@ function FeaturedWork() {
     <section className="relative mx-auto max-w-7xl px-6 lg:px-12 py-24">
       <div className="flex items-end justify-between mb-12 gap-6">
         <FadeIn>
-          <p className="label-mono mb-4">Selected work · 2021, 2026</p>
+          <p className="label-mono mb-4">Selected engagements · 2021, 2026</p>
           <h2 className="font-display text-4xl md:text-5xl tracking-tight">
             Start with the <span className="gradient-ink">proof.</span>
           </h2>
@@ -300,13 +301,13 @@ function StoryFeature() {
     <section className="relative mx-auto max-w-7xl px-6 lg:px-12 py-20">
       <div className="grid gap-10 md:grid-cols-12 items-center">
         <FadeIn className="md:col-span-7">
-          <p className="label-mono mb-4">Story · Why I measure</p>
+          <p className="label-mono mb-4">Story · How I learned to deliver</p>
           <h2 className="font-display text-4xl md:text-5xl tracking-tight text-balance leading-[1.05]">
             An extinct language taught me <span className="gradient-ink">to question the instrument.</span>
           </h2>
           <p className="mt-5 text-lg md:text-xl text-foreground/80 leading-relaxed text-pretty max-w-[52ch]">
             Rebuilding myaamiaataweenki from archives is where I learned to check a source before
-            trusting it. That habit is the job now.
+            trusting it, and to finish a project that took decades. That habit is the job now.
           </p>
           <div className="mt-7 flex flex-wrap items-center gap-3">
             <Link
@@ -336,10 +337,10 @@ function StoryFeature() {
 
 function Capabilities() {
   const items = [
-    { k: "Methods", v: "Generative & evaluative research, ethnography, diary studies, usability testing, interviews, surveys, IRB compliance." },
-    { k: "Synthesis", v: "Personas, journey maps, opportunity matrices, mixed-methods evaluation frameworks, stakeholder readouts." },
-    { k: "Domains", v: "Conversational AI, consumer hardware, wearables & health, K-12 education, language preservation." },
-    { k: "Stack", v: "Python (stdlib, NLTK), ICC & Cohen's kappa, bootstrap confidence intervals, evaluation rubrics, LLM-as-judge pipelines, qualitative coding, UserTesting." },
+    { k: "Client engagement", v: "Own the relationship from kickoff to handoff: scope, timeline, risks, and regular readouts. At Apple I coordinate 5+ stakeholder teams across engineering, design, and research. In Ireland I ran a two-continent project with Foras na Gaeilge and Údarás na Gaeltachta." },
+    { k: "Onboarding & training", v: "Write the SOPs, train the moderators, run the workshops. I trained 2 new moderators at Apple, designed and delivered workshops for 90+ students and families (+30% engagement), and presented research to 200+ stakeholders." },
+    { k: "Project delivery", v: "Plan, run, and close the work: 4+ end-to-end studies at Apple, hundreds of moderated sessions across five device lines, a $35K+ funded program, and a documentary delivered with Miami Tribe elders." },
+    { k: "Tools & domains", v: "SAP Professional Fundamentals certified, Google UX Design certified, Python (NLTK), survey and interview design, IRB compliance, qualitative coding, spreadsheets and readouts. Domains: AI and conversational products, consumer hardware, education, language and culture." },
   ];
   return (
     <section className="relative mx-auto max-w-7xl px-6 lg:px-12 py-24">
@@ -347,7 +348,7 @@ function Capabilities() {
         <FadeIn className="md:col-span-4">
           <p className="label-mono mb-3">What I bring</p>
           <h2 className="font-display text-4xl md:text-5xl">
-            How I run <span className="gradient-ink">research.</span>
+            How I run <span className="gradient-ink">an engagement.</span>
           </h2>
         </FadeIn>
         <StaggerList className="md:col-span-8 divide-y divide-hairline">
@@ -372,10 +373,11 @@ function Closing() {
       <FadeIn className="relative">
         <p className="label-mono mb-6">Let's talk</p>
         <h2 className="font-display text-5xl md:text-7xl tracking-tight text-balance max-w-[18ch]">
-          Hire the person who <span className="gradient-ink">checks the number.</span>
+          Hire the person who <span className="gradient-ink">gets it delivered.</span>
         </h2>
         <p className="mt-7 text-lg md:text-xl leading-relaxed text-pretty max-w-[46ch]">
-          Evaluation, measurement, and conversational AI research. Your data, my method, one team.
+          Client engagement, onboarding, training, and project delivery. Your team, my
+          follow-through.
         </p>
         <div className="mt-10 flex flex-wrap gap-4">
           <Link

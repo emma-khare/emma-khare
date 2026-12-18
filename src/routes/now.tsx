@@ -17,7 +17,7 @@ export const Route = createFileRoute("/now")({
   head: () => ({
     meta: [
       { title: "Now | Emma Khare" },
-      { name: "description", content: "What Emma Khare is working on, reading, learning, and thinking about right now." },
+      { name: "description", content: "What Emma Khare is working on, learning, and delivering right now." },
       { property: "og:title", content: "Now | Emma Khare" },
       { property: "og:description", content: "What Emma is working on, reading, and learning right now." },
     ],
@@ -81,7 +81,7 @@ const FOCUS = [
   },
   {
     label: "Work",
-    text: "Coordinating studies at Apple, after a year moderating conversational-AI and voice research. I study how people talk to AI in practice: pauses, repairs, and the moments trust breaks.",
+    text: "Coordinating studies at Apple: I plan the schedule, keep stakeholder teams aligned, and run sessions end to end. I also study how people talk to AI in practice: pauses, repairs, and the moments trust breaks.",
   },
   {
     label: "Side project",
@@ -177,11 +177,11 @@ function Now() {
         </StaggerList>
       </section>
 
-      {/* Most recent — AI evaluations audit */}
+      {/* Most recent — course audit */}
       <section className="mx-auto max-w-7xl px-6 lg:px-12 pt-16 pb-10 border-t border-hairline">
         <div className="grid gap-12 md:grid-cols-12">
           <FadeIn className="md:col-span-4">
-            <p className="label-mono">Most recent · AI evaluations audit</p>
+            <p className="label-mono">Most recent · Course audit</p>
             <h2 className="mt-4 font-display text-3xl md:text-4xl text-balance">
               Auditing a course <span className="gradient-ink">Claude built.</span>
             </h2>
@@ -468,7 +468,7 @@ function Now() {
       <section className="mx-auto max-w-7xl px-6 lg:px-12 pb-24 border-t border-hairline pt-14">
         <div className="flex flex-wrap items-center justify-between gap-6">
           <p className="font-display text-3xl md:text-4xl tracking-tight text-balance max-w-[26ch]">
-            Bring me the question your survey <span className="gradient-ink">can't answer.</span>
+            Bring me the program that <span className="gradient-ink">needs delivering.</span>
           </p>
           <Link to="/contact" className="inline-flex items-center gap-2 rounded-full bg-foreground text-background px-6 py-3 text-sm font-medium hover:scale-[1.02] transition-transform">
             Tell me about it →

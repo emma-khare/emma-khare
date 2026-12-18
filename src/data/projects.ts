@@ -683,7 +683,7 @@ const projectsRaw: Project[] = [
     year: "2026",
     role: "Independent Researcher & Builder",
     client: "Independent research portfolio",
-    tags: ["AI Evaluation", "Reliability", "Psychometrics"],
+    tags: ["Evaluation", "Reliability", "Psychometrics"],
     accent: "blue",
     repoUrl: "https://github.com/emma-khare/llm-judge-agreement",
     cover:

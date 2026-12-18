@@ -8,8 +8,8 @@ export function Footer() {
         <div className="md:col-span-5">
           <p className="label-mono mb-3">Currently</p>
           <p className="font-display text-3xl leading-tight text-balance">
-            Open to research roles in AI evaluation &amp; measurement, conversational AI, and
-            language data.
+            Open to Engagement Manager roles: client engagement, onboarding, training, and project
+            delivery.
           </p>
         </div>
 
@@ -42,7 +42,7 @@ export function Footer() {
       <div className="border-t border-hairline">
         <div className="mx-auto max-w-7xl px-6 lg:px-12 py-6 flex flex-wrap items-center justify-between gap-4">
           <p className="label-mono no-rule">© {year} Emma Khare</p>
-          <p className="label-mono no-rule">Available for research roles</p>
+          <p className="label-mono no-rule">Available for engagement roles</p>
         </div>
       </div>
     </footer>
